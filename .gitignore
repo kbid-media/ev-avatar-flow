@@ -1,0 +1,16 @@
+.env
+*.env
+__pycache__/
+*.pyc
+takes/
+_conferencia/
+*.mp4
+*.mov
+*.wav
+*.mp3
+
+# fotos e sheets ficam fora do GitHub (vão no fotos_rodrigo_davi.zip)
+*.jpg
+*.jpeg
+*.png
+*.webp

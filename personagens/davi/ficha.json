@@ -1,0 +1,26 @@
+{
+  "id": "davi",
+  "nome": "Davi",
+  "nome_completo": "Davi Domnowski",
+  "papel": "Apresentador do podcast Economia Viva",
+  "voz": {
+    "elevenlabs_voice_id": "lEFCpeY7YA7xGKmHl3gW",
+    "tipo": "IVC (clone rapido)",
+    "obs": "So funciona com a chave ElevenLabs da conta dona do clone."
+  },
+  "referencias": [
+    {"arquivo": "sheet.jpg", "uso": "PROPORCAO DO CORPO. A figura em pe da esquerda e a referencia principal de corpo."},
+    {"arquivo": "meio_corpo.jpg", "uso": "Meio corpo de frente, roupa e ombros."},
+    {"arquivo": "rosto.jpg", "uso": "Identidade do rosto."}
+  ],
+  "dna_en": "heavy-set robust Brazilian man around 40, large round head, short neck, broad shoulders, wide short torso and a rounded belly (head-to-body ratio about 1 to 6.5, NOT slim, NOT tall and elongated, head NOT small), bald with very short light hair on the sides, light blue eyes, full round face, short grey beard",
+  "roupa_en": "navy blue long-sleeve dress shirt with a chest pocket, tucked into dark jeans with a brown belt",
+  "roupa_pt": "camisa social azul-marinho de manga longa com bolso, por dentro da calca jeans escura, cinto marrom",
+  "cenario_padrao_en": "cozy studio with a vertical wooden slat wall and two warm amber filament bulbs softly blurred on the left",
+  "cenario_padrao_pt": "estudio aconchegante com painel de madeira ripada e duas lampadas de filamento ambar desfocadas a esquerda",
+  "palavras_criticas": [],
+  "erros_conhecidos": [
+    "O Flow e o Seedance tendem a afinar e alongar o corpo dele e diminuir a cabeca. Por isso o frame inicial sempre usa o sheet.jpg como referencia de proporcao.",
+    "Nunca usar quadro de video gerado por outra IA como referencia de rosto: o rosto deriva e deixa de ser ele."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "rodrigo",
+  "nome": "Rodrigo",
+  "nome_completo": "Rodrigo Ventre",
+  "papel": "Socio e apresentador do Economia Viva, especialista financeiro",
+  "voz": {
+    "elevenlabs_voice_id": "HOmnEQsfLFP8hUg21fmq",
+    "tipo": "IVC (clone rapido)",
+    "obs": "So funciona com a chave ElevenLabs da conta dona do clone."
+  },
+  "referencias": [
+    {"arquivo": "sheet.jpg", "uso": "PROPORCAO DO CORPO. A figura em pe da esquerda e a referencia principal de corpo."},
+    {"arquivo": "em_pe.jpg", "uso": "Corpo inteiro em pe, postura e roupa."},
+    {"arquivo": "rosto.jpg", "uso": "Identidade do rosto em alta resolucao."}
+  ],
+  "dna_en": "Brazilian man around 40, medium athletic build with balanced proportions (head-to-body ratio about 1 to 7.5), oval masculine face, voluminous dark brown natural curly hair, full well-kept dark brown beard, round tortoiseshell glasses, dark brown eyes, warm olive skin with natural texture",
+  "roupa_en": "navy blue long-sleeve button-down dress shirt with open collar, dark trousers with a black belt",
+  "roupa_pt": "camisa social azul-marinho de manga longa com colarinho aberto, calca escura com cinto preto",
+  "cenario_padrao_en": "modern minimalist studio with soft warm light and a blurred bookshelf behind him",
+  "cenario_padrao_pt": "estudio moderno com luz quente suave e estante de livros desfocada ao fundo",
+  "palavras_criticas": [
+    {"palavra": "Ventre", "como_escrever_no_prompt": "VEN-TRE", "explicacao": "Sobrenome dito como a palavra 'ventre' (VEN-tri), com o R logo depois do T. Os modelos costumam falar 'Vente'."}
+  ],
+  "erros_conhecidos": [
+    "Ja saiu 'Rodrigo Vente' no Seedance e no ElevenLabs v3. Escrever 'VEN-TRE' no prompt e explicar a pronuncia resolveu. No ElevenLabs, o modelo eleven_multilingual_v2 acertou e o eleven_v3 errou."
+  ]
+}
