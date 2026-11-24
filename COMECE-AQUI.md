@@ -1,7 +1,9 @@
 # 🎬 Comece aqui: vídeos do Rodrigo e do Davi
 
-Você conversa com o **Claude**. Ele faz a foto, te diz o que fazer no Flow e troca a voz.
+Você conversa com o **Claude**. Ele faz a foto, **abre uma página guia** com tudo para copiar e colar no Flow, e troca a voz.
 Você só clica onde ele mandar.
+
+> ✅ As conexões (Higgsfield, ElevenLabs, Google Flow) **já estão configuradas na equipe**. Você não precisa criar conta nem conectar nada.
 
 ---
 
@@ -34,11 +36,11 @@ Você só clica onde ele mandar.
 | Etapa | Quem faz | O que acontece |
 |---|---|---|
 | 1. Foto | Claude | Gera a foto inicial (ele mostra o custo e espera você dizer "pode") |
-| 2. Flow | **Você** | Sobe a foto no Flow, cola o prompt que ele mandou e gera |
+| 2. Flow | **Você** | Abre sozinha a **página guia**: Copiar imagem → Copiar prompt → gerar → ⋮ Renomear com **Copiar título** |
 | 3. Voz | Claude | Troca a voz pela voz clonada |
 | 4. Entrega | Claude | Te dá o vídeo pronto |
 
-**c)** Na etapa 2, para baixar do Flow: clique no ⚡ → ligue **Escolher os vídeos** → marque o melhor → **Baixar**. Depois arraste o arquivo para o Claude.
+**c)** Na etapa 2, para baixar do Flow: clique no ⚡ → ligue **Escolher os vídeos** → marque o melhor → **Baixar**. O arquivo sai com o título que você colou. Depois arraste o arquivo para o Claude.
 
 ---
 
@@ -55,7 +57,7 @@ Abra o projeto no Flow → clique no ⚡ → **Baixar vídeos**. Sai em 1080p, e
 | O Claude não entende "take do Rodrigo" | Feche e abra o Claude Code de novo (ele carrega a skill ao abrir) |
 | O Claude diz que falta a foto ou o sheet | Rode o comando do passo 1a de novo e arraste o `fotos_rodrigo_davi.zip` |
 | "defina a variável ELEVENLABS_API_KEY" | Rode o comando do passo 1a de novo e cole a chave |
-| O Claude diz que o Higgsfield não está conectado | No Claude Code, digite `/mcp`, escolha **higgsfield** e faça login |
+| A página guia não abriu | Peça ao Claude: "abre a página guia de novo" |
 | Atualizar tudo | Rode o comando do passo 1a de novo |
 
 ---

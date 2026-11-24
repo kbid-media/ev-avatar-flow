@@ -32,7 +32,9 @@ A pessoa pode ter TDAH e pouca paciência para texto longo. Então:
 | 3B. Fala nova + boca | ElevenLabs, texto para fala + Sync Lipsync 3 (`sync_so`) | `scripts/fala_clone.py` + MCP `higgsfield` |
 | Conferência | FFmpeg + faster-whisper | `scripts/conferir.py` |
 | Thumb com nome | Pillow | `scripts/thumb.py` |
+| Página guia (Flow) | HTML com Copiar título / imagem / prompt, abre sozinha | `scripts/guia.py` |
 
+**Conexões:** na equipe, Higgsfield, ElevenLabs e as demais conexões já estão configuradas; só verifique se uma ferramenta falhar.
 Os scripts rodam com `python` (no Windows, `python3` costuma ser o atalho da Store). Precisam de `ELEVENLABS_API_KEY` no ambiente.
 Personagens ficam em `personagens/<id>/`, com `ficha.json` e fotos. Hoje existem `davi` e `rodrigo`.
 
@@ -69,12 +71,20 @@ Pasta de saída: `<pasta do personagem no projeto>/TAKES/<AAAA-MM-DD>_<assunto>/
 
 ## Etapa 2 de 4: Flow (a pessoa faz)
 
-Mande **só isto**, curto:
-- O caminho do `frame_v1.png`.
-- O passo a passo de 5 linhas de `prompts/flow.md`.
-- O prompt preenchido numa caixa de código. Se a fala tiver palavra difícil, escreva do jeito indicado na ficha (ex.: "VEN-TRE") e inclua a linha de PRONÚNCIA.
+**Sempre gere e abra a PÁGINA GUIA** (é ela que a pessoa usa; o chat só aponta para ela):
+1. Monte `<pasta>/02_flow/takes.json` com o(s) take(s):
+   ```json
+   {"titulo": "Rodrigo · <assunto>", "config_flow": "Vídeo · Frames · 9:16 · x1",
+    "takes": [{"nome": "<id>_<assunto>_t01", "duracao": 8, "frame": "<pasta>/01_frame/frame_v1.png",
+               "prompt": "<prompt de prompts/flow.md preenchido>", "tags": ["Rodrigo", "Plano americano"]}]}
+   ```
+   O `nome` é o **título** que o vídeo vai ter no Flow e no arquivo: curto, sem espaço (ex.: `rodrigo_cartao_t01`). Se a fala tiver palavra difícil, escreva do jeito da ficha (ex.: "VEN-TRE") e inclua a linha de PRONÚNCIA no prompt.
+2. Rode `python scripts/guia.py "<pasta>/02_flow/takes.json"`. A página abre sozinha no navegador.
+   Para uma série com roteiro no formato `## nome · N s` + `Imagem inicial` + bloco do prompt, use `python scripts/guia.py ROTEIRO.md --frames <pasta dos frames> [--so take1,take2]`.
+3. No chat, mande só: "Abri a página guia. Siga os 5 passos do topo: copiar imagem, copiar prompt, gerar, ⋮ › Renomear com **Copiar título**, baixar com o ⚡ KbidFlow."
 
 Termine com: "Quando baixar o vídeo, me manda o caminho do arquivo (ou arrasta ele aqui)."
+Se a página não abrir, mande o caminho do `.html` como link para a pessoa clicar.
 Para baixar, a pessoa usa a extensão ⚡ **KbidFlow** (1080p, `Downloads\KbidFlow`). Se ela não tiver a extensão, mande o comando de instalação do `COMECE-AQUI.md`.
 Se a pessoa disser que o corpo mudou no vídeo, sugira gerar de novo no Flow reforçando "manter exatamente o corpo e a proporção da imagem inicial".
 
