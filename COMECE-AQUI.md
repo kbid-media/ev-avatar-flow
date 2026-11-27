@@ -50,6 +50,20 @@ Abra o projeto no Flow → clique no ⚡ → **Baixar vídeos**. Sai em 1080p, e
 
 ---
 
+## 4 · Gerar em série com o agente do Flow
+
+Para muitos takes de uma vez (um anúncio inteiro), use o **agente do Flow** com a fila da KbidFlow:
+
+**a)** No projeto do Flow: crie os **Personagens** (Rodrigo Ventre / Davi Domnowski) com as fotos do kit.
+
+**b)** Cole a persona do artista nas instruções do agente: **[AGENTE_FLOW.md](AGENTE_FLOW.md)**.
+
+**c)** Peça ao Claude os pedidos do anúncio (ele monta a página com **Copiar fila**) e rode no ⚡ › **🤖 Fila do agente**: primeiro as imagens, confira, depois os vídeos.
+
+Passo a passo e regras: [KbidFlow › docs/AGENTE.md](https://github.com/kbid-media/kbidflow/blob/main/docs/AGENTE.md).
+
+---
+
 ## 🆘 Travou?
 
 | O que aconteceu | O que fazer |
